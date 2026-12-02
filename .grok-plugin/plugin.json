@@ -1,0 +1,19 @@
+{
+  "name": "adrio",
+  "version": "1.0.0",
+  "description": "Adrio is an AI media buyer for Meta ads. Create static and video ad creatives for your brand, research competitor ads from the Meta Ad Library, and brief Spark, Adrio's creative agent, through Adrio's hosted MCP server. Sign in with an Adrio account on first connect.",
+  "author": {
+    "name": "Adrio",
+    "email": "info@adrio.ai",
+    "url": "https://adrio.ai"
+  },
+  "homepage": "https://adrio.ai/docs/mcp",
+  "repository": "https://github.com/Adrio-AI/adrio-plugin",
+  "license": "MIT",
+  "keywords": [
+    "adrio",
+    "adrio ads",
+    "adrio spark",
+    "adrio mcp"
+  ]
+}
